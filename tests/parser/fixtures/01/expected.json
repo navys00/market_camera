@@ -1,0 +1,9 @@
+{
+  "purchaseDate": "2026-05-21",
+  "receiptTotal": 461.9,
+  "items": [
+    { "rawName": "МОЛОКО 2.5% 1Л", "lineTotal": 89.9 },
+    { "rawName": "ХЛЕБ БОРОДИНСКИЙ", "lineTotal": 52 },
+    { "rawName": "СЫР РОССИЙСКИЙ", "lineTotal": 320 }
+  ]
+}

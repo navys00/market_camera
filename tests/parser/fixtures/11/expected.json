@@ -1,0 +1,9 @@
+{
+  "purchaseDate": "2026-05-15",
+  "receiptTotal": 203,
+  "items": [
+    { "rawName": "КЕФИР", "lineTotal": 79 },
+    { "rawName": "ТВОРОГ", "lineTotal": 65 },
+    { "rawName": "ЙОГУРТ", "lineTotal": 59 }
+  ]
+}

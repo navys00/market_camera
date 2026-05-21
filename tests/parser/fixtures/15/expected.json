@@ -1,0 +1,9 @@
+{
+  "purchaseDate": "2026-05-11",
+  "receiptTotal": 517,
+  "items": [
+    { "rawName": "КОЛБАСА", "lineTotal": 380 },
+    { "rawName": "ХЛЕБ", "lineTotal": 42 },
+    { "rawName": "МОЛОКО", "lineTotal": 95 }
+  ]
+}

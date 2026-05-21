@@ -1,0 +1,8 @@
+{
+  "purchaseDate": "2025-12-01",
+  "receiptTotal": 319.4,
+  "items": [
+    { "rawName": "ГОВЯДИНА ФАРШ", "lineTotal": 230.4, "quantity": 0.512 },
+    { "rawName": "СМЕТАНА 15% 400Г", "lineTotal": 89 }
+  ]
+}

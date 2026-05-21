@@ -1,0 +1,8 @@
+{
+  "purchaseDate": "2026-05-21",
+  "receiptTotal": 279,
+  "items": [
+    { "rawName": "ЯЙЦО С1 10ШТ", "lineTotal": 90, "quantity": 2 },
+    { "rawName": "МАСЛО СЛИВ 82.5% 200Г", "lineTotal": 189 }
+  ]
+}

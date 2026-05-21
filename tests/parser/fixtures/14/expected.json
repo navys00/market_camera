@@ -1,0 +1,8 @@
+{
+  "purchaseDate": "2026-05-12",
+  "receiptTotal": 112.66,
+  "items": [
+    { "rawName": "ПОМИДОРЫ", "lineTotal": 67.66, "quantity": 0.34 },
+    { "rawName": "ОГУРЦЫ", "lineTotal": 45 }
+  ]
+}

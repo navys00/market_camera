@@ -1,0 +1,8 @@
+{
+  "purchaseDate": "2026-05-17",
+  "receiptTotal": 1048,
+  "items": [
+    { "rawName": "РИС", "lineTotal": 449 },
+    { "rawName": "МАСЛО", "lineTotal": 599 }
+  ]
+}

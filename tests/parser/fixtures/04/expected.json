@@ -1,0 +1,8 @@
+{
+  "purchaseDate": "2026-01-10",
+  "receiptTotal": 243.5,
+  "items": [
+    { "rawName": "КОКА-КОЛА 0.5Л", "lineTotal": 198, "quantity": 2 },
+    { "rawName": "ВОДА НЕГАЗ 1.5Л", "lineTotal": 45.5 }
+  ]
+}

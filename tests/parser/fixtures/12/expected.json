@@ -1,0 +1,8 @@
+{
+  "purchaseDate": "2026-05-14",
+  "receiptTotal": 808.8,
+  "items": [
+    { "rawName": "КУРИЦА", "lineTotal": 358.8, "quantity": 1.2 },
+    { "rawName": "РЫБА", "lineTotal": 450 }
+  ]
+}

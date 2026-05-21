@@ -1,0 +1,8 @@
+{
+  "purchaseDate": "2026-03-15",
+  "receiptTotal": 206.17,
+  "items": [
+    { "rawName": "БАНАНЫ", "lineTotal": 76.18, "quantity": 0.856 },
+    { "rawName": "ЯБЛОКИ ГОЛД", "lineTotal": 129.99 }
+  ]
+}
